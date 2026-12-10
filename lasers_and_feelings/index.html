@@ -6,13 +6,31 @@
     <title>Lasers and Feelings Tool</title>
 </head>
 <body>
-   <button onClick="throwDice();" type="button">Throw</button>
-    <p>Result: </p> 
+    <h1>Lasers and Feelings Tool</h1>
+
+    <h2>Dice</h2>
+    <button onClick="throwDice();" type="button">Throw</button>
+    <p>Result: </p>
     <p id="result"></p>
+
+    <h2>Character</h2>
+    <label>Character name: <input id="charName" type="text"></label>
+    <button onClick="saveName();" type="button">Save name</button>
+    <p id="nameDisplay"></p>
+
     <script>
         function throwDice() {
             let result = Math.floor((Math.random() * 6) + 1);
             document.getElementById("result").innerText = result;
+        }
+
+        function saveName() {
+            const name = document.getElementById("charName").value.trim();
+            if (name === "") {
+                document.getElementById("nameDisplay").innerText = "Please enter a name.";
+                return;
+            }
+            document.getElementById("nameDisplay").innerText = "Character: " + name;
         }
     </script>
 </body>
