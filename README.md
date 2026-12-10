@@ -51,11 +51,9 @@ None.
 - (Done) As a player ,I want to be able to throw a dice, because the result of the throw determines if I succed or not in whatever I am trying to do. 
 
 
-
 ## Sprint 2 backlog
 - (Done) As a player, I want to be able to give my character a name, because I want to be immersed into the game.
-- (In progress) As a player, I want to be able to choose a style and role for my character, so I can remember them.
-
+- (Done) As a player, I want to be able to choose a style and role for my character, so I can remember them.
 
 # Data 
 - Results: Result from the latest dice throw . The value is 1, 2, 3, 4, 5, or 6. 

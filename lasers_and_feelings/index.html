@@ -18,6 +18,31 @@
     <button onClick="saveName();" type="button">Save name</button>
     <p id="nameDisplay"></p>
 
+    <label>Style:
+        <select id="style">
+            <option>Alien</option>
+            <option>Android</option>
+            <option>Dangerous</option>
+            <option>Heroic</option>
+            <option>Hot-Shot</option>
+            <option>Intrepid</option>
+            <option>Savvy</option>
+        </select>
+    </label>
+    <label>Role:
+        <select id="role">
+            <option>Doctor</option>
+            <option>Envoy</option>
+            <option>Engineer</option>
+            <option>Explorer</option>
+            <option>Pilot</option>
+            <option>Scientist</option>
+            <option>Soldier</option>
+        </select>
+    </label>
+    <button onClick="saveStyleRole();" type="button">Save style &amp; role</button>
+    <p id="styleRoleDisplay"></p>
+
     <script>
         function throwDice() {
             let result = Math.floor((Math.random() * 6) + 1);
@@ -31,6 +56,13 @@
                 return;
             }
             document.getElementById("nameDisplay").innerText = "Character: " + name;
+        }
+
+        function saveStyleRole() {
+            const style = document.getElementById("style").value;
+            const role = document.getElementById("role").value;
+            document.getElementById("styleRoleDisplay").innerText =
+                "Style: " + style + " | Role: " + role;
         }
     </script>
 </body>
